@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "prompts": [
+    {
+      "name": "gentle_idle_motion",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. The subject stays in the same place and pose direction with only natural, subtle lifelike motion: gentle breathing and the small hair, clothing or ambient movement already implied by the scene. Camera stays still. End state: same framing and pose as the start, motion calm and ongoing."
+    },
+    {
+      "name": "look_around",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. The subject slowly turns the head to look to one side, pauses briefly, then turns back to face the original direction, with a natural, relaxed expression throughout. Camera stays still. End state: head back in the starting direction, same framing as the start."
+    },
+    {
+      "name": "step_forward",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. The subject takes a few slow, natural steps forward toward the camera within the same setting, staying fully in frame, arms and clothing moving naturally with the steps. Camera stays still. End state: subject closer to the camera, still walking at the same pace."
+    },
+    {
+      "name": "wave_greeting",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. The subject raises one hand and waves gently toward the camera a few times with a friendly, natural expression, then lowers the hand back down. Camera stays still. End state: hand lowered, pose and framing close to the start."
+    },
+    {
+      "name": "turn_and_look_back",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. The subject slowly turns the upper body partly away from the camera, then looks back over the shoulder toward the camera and holds that look. Camera stays still. End state: body partly turned, face looking back at the camera, same setting and lighting."
+    },
+    {
+      "name": "reach_toward_camera",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. The subject slowly reaches one hand toward the camera, fingers relaxed and natural, holds the reach briefly, then draws the hand back. Camera stays still, focus stays on the subject. End state: hand back near the starting pose, same framing as the start."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[project]
+
+# torch and numpy come with ComfyUI itself; only these two are declared here.
+dependencies = ["aiohttp", "Pillow"]
+name = "comfyui-videosequencer"
+description = "Batch video generation toolkit for ComfyUI: first/last-frame, reference-video, and prompt sequences with checkpoint resume, preview, timing, and clip saving."
+version = "0.1.0"
+license = "MIT"
+
+[project.urls]
+Repository = "https://github.com/hermankwan/ComfyUI-VideoSequencer"
+#  Used by Comfy Registry https://registry.comfy.org
+Documentation = "https://github.com/hermankwan/ComfyUI-VideoSequencer"
+"Bug Tracker" = "https://github.com/hermankwan/ComfyUI-VideoSequencer/issues"
+
+[tool.comfy]
+PublisherId = "hermankwan"
+DisplayName = "ComfyUI-VideoSequencer"
+Icon = "https://avatars.githubusercontent.com/u/138355060?s=64&v=4"
+# Every runtime file must ship, routes.py included; snapshots/config/cache
+# directories are created at runtime and never packaged with content.
+includes = [
+    "__init__.py",
+    "routes.py",
+    "modules",
+    "nodes",
+    "web",
+    "utils",
+    "example_workflows",
+    "assets",
+    "docs",
+    "prompts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+]
+# Tested on ComfyUI 0.50.0 (legacy and Nodes 2.0); should also work on
+# other ComfyUI versions — no hard version floor is declared.

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "prompts": [
+    {
+      "name": "copy_reference_motion",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the first reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations. The subject performs the same action as in the reference video, with the same timing, direction and pace, adapted naturally to the subject in the reference image. Camera stays still. End state: the action completed as in the reference video, same framing as the start."
+    },
+    {
+      "name": "copy_reference_camera",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the first reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations. The subject stays in place with only subtle natural motion, while the camera repeats the camera movement of the reference video with the same direction, speed and framing change. End state: the same final framing the reference camera move produces, on the reference image scene."
+    },
+    {
+      "name": "copy_motion_and_camera",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the first reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations. Recreate the reference video shot with this subject and scene: same action, same camera movement, same timing and pacing. End state: the shot ends where the reference video shot ends, on the reference image scene."
+    },
+    {
+      "name": "transfer_style_and_pacing",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the first reference image. Keep the subject, face, clothing, objects and setting exactly as shown in the reference image; do not add or remove people, objects, text or locations, and do not change identity. Apply the visual style, lighting mood, color grading and pacing of the reference video to this scene, with natural motion consistent with the reference image. Camera moves gently as in the reference video. End state: same framing as the start, in the reference video style."
+    },
+    {
+      "name": "copy_gesture_and_expression",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the first reference image. Keep the subject's identity, face, hairstyle, clothing, setting, lighting and colors exactly as shown in the reference image; do not change who the subject is. The subject copies the gestures and facial expressions of the reference video with the same timing, naturally and without exaggeration. Keep skin matte and natural: no oily shine or plastic sheen. Camera stays still. End state: expression settling back to calm, same framing as the start."
+    },
+    {
+      "name": "extend_reference_clip",
+      "prompt": "One continuous shot, 5 seconds, no cut. Continue seamlessly from the final moment of the reference video: same subject, face, clothing, objects, setting, lighting, colors, visual style, motion direction and camera movement, with no jump or restart. Do not add or remove people, objects, text or locations, and do not change identity. The ongoing action and camera move simply carry on at the same pace and ease out gently. End state: the same scene a few seconds later, motion calm and ongoing."
+    }
+  ]
+}

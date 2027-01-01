@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "prompts": [
+    {
+      "name": "seg01_push_in_begin",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the first reference frame. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference frame; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. Keep skin matte and natural under soft diffuse light, exactly as in the reference frame: no oily shine, glossy forehead/cheek highlights, plastic sheen, or rising saturation, contrast or sharpening from segment to segment. The subject begins only natural, subtle movement consistent with the reference frame (breathing, hair, clothing or ambient motion already implied by the scene), staying in the same place and pose direction. Camera makes a very slow, smooth push-in toward the main subject, keeping the original composition and horizon level. End state: slightly closer framing than the start, subject mid-motion, camera still moving forward slowly."
+    },
+    {
+      "name": "seg02_track_parallax",
+      "prompt": "Continue seamlessly from the previous segment's final frame, one continuous shot, 5 seconds, no cut. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference frame; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. Keep skin matte and natural under soft diffuse light, exactly as in the reference frame: no oily shine, glossy forehead/cheek highlights, plastic sheen, or rising saturation, contrast or sharpening from segment to segment. The subject continues the same natural motion in the same direction and at the same pace; if the subject was still, keep only subtle lifelike movement. Camera tracks slowly sideways, creating gentle parallax between foreground and background while keeping the subject in frame. End state: subject still centered, background shifted by the lateral move, motion ongoing at the same pace."
+    },
+    {
+      "name": "seg03_gentle_arc",
+      "prompt": "Continue seamlessly from the previous segment's final frame, one continuous shot, 5 seconds, no cut. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference frame; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. Keep skin matte and natural under soft diffuse light, exactly as in the reference frame: no oily shine, glossy forehead/cheek highlights, plastic sheen, or rising saturation, contrast or sharpening from segment to segment. The subject continues its natural motion without starting a new action. Camera arcs slowly and smoothly a short distance around the subject at a constant distance, revealing only the side of the existing scene that the new angle implies. End state: a slightly changed viewing angle of the same subject and setting, subject still in frame, camera movement easing but not stopped."
+    },
+    {
+      "name": "seg04_pull_back_reveal",
+      "prompt": "Continue seamlessly from the previous segment's final frame, one continuous shot, 5 seconds, no cut. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference frame; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. Keep skin matte and natural under soft diffuse light, exactly as in the reference frame: no oily shine, glossy forehead/cheek highlights, plastic sheen, or rising saturation, contrast or sharpening from segment to segment. The subject continues the same natural motion. Camera pulls back slowly and steadily, revealing more of the surroundings already present around the reference frame, with no new location appearing. End state: wider framing of the same scene, subject smaller in frame, camera still easing backward."
+    },
+    {
+      "name": "seg05_push_in_detail",
+      "prompt": "Continue seamlessly from the previous segment's final frame, one continuous shot, 5 seconds, no cut. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference frame; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. Keep skin matte and natural under soft diffuse light, exactly as in the reference frame: no oily shine, glossy forehead/cheek highlights, plastic sheen, or rising saturation, contrast or sharpening from segment to segment. The subject continues its natural motion at the same pace. Camera pushes in slowly toward the main subject, focus staying sharp on the subject, background softening only as natural depth of field. End state: closer framing on the same subject, same expression and pose direction, camera movement slowing."
+    },
+    {
+      "name": "seg06_settle_hold",
+      "prompt": "Continue seamlessly from the previous segment's final frame, one continuous shot, 5 seconds, no cut. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference frame; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. Keep skin matte and natural under soft diffuse light, exactly as in the reference frame: no oily shine, glossy forehead/cheek highlights, plastic sheen, or rising saturation, contrast or sharpening from segment to segment. The subject's natural motion gradually settles to a calm, near-still moment without freezing unnaturally. Camera movement eases smoothly to a complete stop, ending on a stable framing close to the original composition. End state: subject calm and in frame, camera fully still, hold the final moment."
+    }
+  ]
+}

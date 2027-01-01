@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "prompts": [
+    {
+      "name": "portrait_gentle_smile",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference portrait. Keep the person's identity, face, hairstyle, clothing, setting, lighting and colors exactly as shown; do not change who the person is or add or remove people, objects or text. Keep skin matte and natural, exactly as in the reference image: no oily shine, glossy forehead or cheek highlights, plastic sheen, or rising saturation and contrast. The expression softens gradually into a gentle, natural smile, eyes staying relaxed and lifelike. Camera stays still. End state: soft smile held, same framing as the start."
+    },
+    {
+      "name": "portrait_blink_and_breathe",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference portrait. Keep the person's identity, face, hairstyle, clothing, setting, lighting and colors exactly as shown; do not change who the person is or add or remove people, objects or text. Keep skin matte and natural, exactly as in the reference image: no oily shine, glossy forehead or cheek highlights, plastic sheen, or rising saturation and contrast. Only natural lifelike micro-motion: gentle breathing, natural blinking and a very slight head movement, expression staying as in the reference portrait. Camera stays still. End state: same pose and framing as the start, calm and alive."
+    },
+    {
+      "name": "portrait_glance_side_and_back",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference portrait. Keep the person's identity, face, hairstyle, clothing, setting, lighting and colors exactly as shown; do not change who the person is or add or remove people, objects or text. Keep skin matte and natural, exactly as in the reference image: no oily shine, glossy forehead or cheek highlights, plastic sheen, or rising saturation and contrast. The eyes glance slowly to one side as if noticing something off-camera, hold briefly, then return to the original gaze direction, head moving only slightly. Camera stays still. End state: gaze back where it started, same framing."
+    },
+    {
+      "name": "portrait_head_tilt_and_nod",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference portrait. Keep the person's identity, face, hairstyle, clothing, setting, lighting and colors exactly as shown; do not change who the person is or add or remove people, objects or text. Keep skin matte and natural, exactly as in the reference image: no oily shine, glossy forehead or cheek highlights, plastic sheen, or rising saturation and contrast. The head tilts gently to one side with a soft expression, then gives one small, natural nod and settles back toward the starting pose. Camera stays still. End state: head near the starting pose, calm expression."
+    },
+    {
+      "name": "portrait_hair_in_breeze",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference portrait. Keep the person's identity, face, hairstyle, clothing, setting, lighting and colors exactly as shown; do not change who the person is or add or remove people, objects or text. Keep skin matte and natural, exactly as in the reference image: no oily shine, glossy forehead or cheek highlights, plastic sheen, or rising saturation and contrast. A gentle breeze moves the hair and clothing slightly and naturally while the person stays in place with a calm expression and natural blinking. Camera stays still. End state: hair settling, same pose and framing as the start."
+    },
+    {
+      "name": "portrait_soft_laugh",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference portrait. Keep the person's identity, face, hairstyle, clothing, setting, lighting and colors exactly as shown; do not change who the person is or add or remove people, objects or text. Keep skin matte and natural, exactly as in the reference image: no oily shine, glossy forehead or cheek highlights, plastic sheen, or rising saturation and contrast. The expression warms into a brief, soft, natural laugh with a slight head movement, then settles back into a gentle smile without exaggeration. Camera stays still. End state: gentle smile, same framing as the start."
+    }
+  ]
+}

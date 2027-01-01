@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "prompts": [
+    {
+      "name": "camera_push_in",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. The subject stays in place with only subtle natural motion. Camera makes a slow, smooth push-in toward the main subject, keeping the original composition and horizon level. End state: closer framing on the same subject, camera still moving forward slowly."
+    },
+    {
+      "name": "cam_pull_back_reveal",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. The subject stays in place with only subtle natural motion. Camera pulls back slowly and steadily, revealing more of the surroundings already present around the reference image, with no new location appearing. End state: wider framing of the same scene, subject smaller in frame."
+    },
+    {
+      "name": "camera_orbit_left",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. The subject stays in place with only subtle natural motion. Camera orbits slowly to the left around the subject at a constant distance, with gentle parallax in the background, subject staying sharp and in frame. End state: a slightly changed viewing angle of the same subject and setting."
+    },
+    {
+      "name": "cam_pan_right_reveal",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. The subject stays in place with only subtle natural motion. Camera pans smoothly to the right, revealing more of the existing scene on that side, horizon level throughout. End state: framing shifted to the right side of the same scene, pan easing to a stop."
+    },
+    {
+      "name": "cam_tilt_up",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. The subject stays in place with only subtle natural motion. Camera tilts slowly upward, revealing more of the upper part of the existing scene while keeping the subject in frame. End state: higher framing of the same scene, tilt easing to a stop."
+    },
+    {
+      "name": "cam_track_sideways",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference image. Keep the subject, face, clothing, objects, setting, lighting, colors and visual style exactly as shown in the reference image; do not add or remove people, objects, text or locations, and do not change identity or morph the scene. The subject stays in place with only subtle natural motion. Camera tracks slowly sideways, creating gentle parallax between foreground and background while keeping the subject in frame. End state: subject still in frame, background shifted by the lateral move, motion ongoing."
+    }
+  ]
+}

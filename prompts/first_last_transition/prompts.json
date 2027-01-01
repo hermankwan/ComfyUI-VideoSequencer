@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "prompts": [
+    {
+      "name": "smooth_pose_transition",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the first frame and end exactly on the last frame. The same subject moves smoothly and continuously from the starting pose and position to the ending pose and position, with natural in-between motion and no jump, morph or identity change. Keep clothing, setting, lighting, colors and visual style consistent between the two frames. Camera stays still unless the two frames imply a camera move. End state: the last frame, held calmly."
+    },
+    {
+      "name": "camera_move_transition",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the first frame and end exactly on the last frame. The change between the two frames is mainly the camera: move the camera smoothly and steadily from the first framing to the last framing in one continuous move, subject and scene staying the same with only subtle natural motion. No cut, no morph, no new objects or locations. End state: the last frame framing, camera easing to a stop."
+    },
+    {
+      "name": "lighting_change_transition",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the first frame and end exactly on the last frame. The subject and scene stay in place with only subtle natural motion while the lighting, color temperature and shadows change gradually and evenly from the first frame to the last frame, as if time is passing. No cut, no morph, nothing added or removed. End state: the last frame lighting, held calmly."
+    },
+    {
+      "name": "subject_moves_transition",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the first frame and end exactly on the last frame. The same subject travels smoothly from the starting position to the ending position along a natural path within the same setting, at an even pace, with natural body, clothing and ambient motion. Keep identity, clothing, setting and lighting consistent; camera stays still unless the two frames imply a camera move. End state: the last frame, subject arrived."
+    },
+    {
+      "name": "scene_state_transition",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the first frame and end exactly on the last frame. The scene itself changes gradually from its starting state to its ending state: objects and surroundings transform smoothly and physically, with no sudden appearance, disappearance or cut. Keep the overall setting, lighting direction, colors and visual style consistent between the two frames. End state: the last frame, held calmly."
+    },
+    {
+      "name": "zoom_framing_transition",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the first frame and end exactly on the last frame. The framing changes smoothly from the first frame scale to the last frame scale in one steady push-in or pull-back, whichever the two frames imply, keeping the subject centered and sharp with only subtle natural motion. No cut, no morph, no new objects or locations. End state: the last frame framing, camera easing to a stop."
+    }
+  ]
+}

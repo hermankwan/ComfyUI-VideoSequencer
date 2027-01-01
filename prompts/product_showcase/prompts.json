@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "prompts": [
+    {
+      "name": "product_hero_push_in",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference product image. Keep the product's exact shape, proportions, colors, materials, labels and any text exactly as shown; do not invent or change any brand name, logo or text, and do not add other products, people or props. Keep the background and lighting as in the reference image. Camera pushes in slowly toward the product, keeping it centered and sharp. End state: closer hero framing of the same product."
+    },
+    {
+      "name": "product_slow_orbit",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference product image. Keep the product's exact shape, proportions, colors, materials, labels and any text exactly as shown; do not invent or change any brand name, logo or text, and do not add other products, people or props. Keep the background and lighting as in the reference image. Camera orbits slowly around the product at a constant distance, product staying centered and sharp. End state: a slightly changed viewing angle of the same product."
+    },
+    {
+      "name": "product_turntable_rotate",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference product image. Keep the product's exact shape, proportions, colors, materials, labels and any text exactly as shown; do not invent or change any brand name, logo or text, and do not add other products, people or props. Keep the background and lighting as in the reference image. The product rotates slowly in place like on a turntable, labels staying readable and undistorted, camera still. End state: product turned partway around, still centered and sharp."
+    },
+    {
+      "name": "product_detail_closeup",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference product image. Keep the product's exact shape, proportions, colors, materials, labels and any text exactly as shown; do not invent or change any brand name, logo or text, and do not add other products, people or props. Keep the background and lighting as in the reference image. Camera moves in close and pans slowly across the product surface, showing its real texture and details, focus sharp throughout. End state: close framing on another part of the same product."
+    },
+    {
+      "name": "product_light_sweep",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference product image. Keep the product's exact shape, proportions, colors, materials, labels and any text exactly as shown; do not invent or change any brand name, logo or text, and do not add other products, people or props. Keep the background as in the reference image. A soft highlight sweeps slowly across the product surface once, revealing its material and finish, while the product and camera stay still. End state: lighting back to the reference image look, product unchanged."
+    },
+    {
+      "name": "product_pull_back_hero",
+      "prompt": "One continuous shot, 5 seconds, no cut. Start exactly from the reference product image. Keep the product's exact shape, proportions, colors, materials, labels and any text exactly as shown; do not invent or change any brand name, logo or text, and do not add other products, people or props. Keep the background and lighting as in the reference image. Camera pulls back slowly and steadily to a clean final hero framing with the product centered, then eases to a stop. End state: wider framing of the same product, held still."
+    }
+  ]
+}
