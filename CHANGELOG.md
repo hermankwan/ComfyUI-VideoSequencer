@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Lost-frame warning covers backend disconnects.** When the in-flight segment is found neither in the queue nor in history after a workflow switch or a backend disconnect/restart, the Queuer stops and now says so accurately: `The in-flight prompt was lost (workflow switch or backend disconnect); run stopped. Queue All to continue.`
+
 ## 0.1.0
 
 - Initial release. Batch video generation for ComfyUI: one sequencer
